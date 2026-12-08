@@ -10,3 +10,4 @@ public class MasterCard implements Card {
 	}
 
 }
+ 
